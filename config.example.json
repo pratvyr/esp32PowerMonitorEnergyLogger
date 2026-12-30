@@ -1,0 +1,47 @@
+{
+    "calibration": {
+        "current": {
+            "gain": 1.0,
+            "offset": 0.0
+        },
+        "voltage": {
+            "gain": 1.0,
+            "offset": 0.0
+        }
+    },
+    "max_gap_s": 5.0,
+    "require_checksum": true,
+    "tariff": {
+        "currency": "INR",
+        "fixed_charge": 50.0,
+        "slabs": [
+            {
+                "rate_per_kwh": 3.0,
+                "up_to_kwh": 100
+            },
+            {
+                "rate_per_kwh": 4.5,
+                "up_to_kwh": 200
+            },
+            {
+                "rate_per_kwh": 6.5,
+                "up_to_kwh": 400
+            },
+            {
+                "rate_per_kwh": 8.0,
+                "up_to_kwh": null
+            }
+        ],
+        "tax_percent": 5.0
+    },
+    "thresholds": {
+        "critical_current_a": 3.0,
+        "critical_voltage_v": 10.0,
+        "dropout_gap_s": 5.0,
+        "max_current_a": 2.5,
+        "max_power_w": 60.0,
+        "max_voltage_v": 13.5,
+        "min_voltage_v": 10.8,
+        "stuck_sample_count": 20
+    }
+}

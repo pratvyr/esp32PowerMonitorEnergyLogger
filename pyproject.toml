@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "esp32-power-monitor"
+version = "0.1.0"
+description = "Host-side parser, energy logger and tariff calculator for an ESP32 + INA219 power monitor"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+power-monitor = "power_monitor.cli:main"
+
+[tool.setuptools]
+packages = ["power_monitor"]
